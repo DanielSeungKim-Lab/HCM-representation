@@ -1,0 +1,8 @@
+threshold,cutoff,black_nh_pct,white_nh_pct,n_black_nh,n_white_nh,source
+bmi_max,35,27.612513,19.34429,2326,3026,NHANES 2017-March 2020 pre-pandemic
+bmi_max,37,21.782049,13.571195,2326,3026,NHANES 2017-March 2020 pre-pandemic
+bmi_max,40,13.74624742696165,8.839956856316077,2326,3026,NHANES 2017-March 2020 pre-pandemic
+hemoglobin_min_g_dl,10,2.852944,0.51203,2180,2972,NHANES 2017-March 2020 pre-pandemic
+egfr_min,30,1.608726,0.329957,2078,2903,NHANES 2017-March 2020 pre-pandemic
+ntprobnp_min_pg_ml,300,91.87,86.5,2190,6341,NHANES 1999-2004 surplus sera
+ntprobnp_min_pg_ml,225,89.5,82.1,2190,6341,NHANES 1999-2004 surplus sera

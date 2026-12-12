@@ -1,0 +1,386 @@
+nct,facility,city,fips
+NCT01127061,Stanford University,Stanford,06085
+NCT01127061,University of Michigan Cardiovascular Center,Ann Arbor,26161
+NCT01912534,Stanford University,Stanford,06085
+NCT01912534,University of Colorado,Aurora,08001
+NCT01912534,University of Chicago,Chicago,17031
+NCT01912534,Johns Hopkins University,Baltimore,24510
+NCT01912534,Brigham & Women's Hospital,Boston,25025
+NCT01912534,Children's Hospital Boston,Boston,25025
+NCT01912534,University of Michigan,Ann Arbor,26161
+NCT01912534,Washington University School Medicine,St Louis,29510
+NCT01912534,Cinncinnati Children's Hospital Medical Center,Cincinnati,39061
+NCT01912534,Cleveland Clinic Foundation,Cleveland,39035
+NCT01912534,Children's Hospital of Philadelphia,Philadelphia,42101
+NCT01912534,University of Pennsylvania,Philadelphia,42101
+NCT01912534,Vanderbilt University,Nashville,47037
+NCT02291237,Cedars-Sinai Heart Institute,Los Angeles,06037
+NCT02291237,University of California Los Angeles,Los Angeles,06037
+NCT02291237,Stanford University,Stanford,06085
+NCT02291237,Yale New Haven Hospital,New Haven,09170
+NCT02291237,Athens Regional Medical Center,Athens,13059
+NCT02291237,Northwestern Memorial Hospital,Chicago,17031
+NCT02291237,University of Iowa Hospitals and Clinics,Iowa City,19103
+NCT02291237,Brigham & Women's Hospital and Harvard Medical School,Boston,25025
+NCT02291237,Massachusetts General Hospital,Boston,25025
+NCT02291237,Tufts Medical Center,Boston,25025
+NCT02291237,Washington University School of Medicine,St Louis,29510
+NCT02291237,Morristown Medical Center,Morristown,34027
+NCT02291237,Columbia University Medical Center/ New York Presbyterian,New York,36061
+NCT02291237,NYU School of Medicine Pediatrics,New York,36061
+NCT02291237,Duke Health Center at Southpoint,Durham,37063
+NCT02291237,Oregon Health and Science University,Portland,41051
+NCT02291237,St. Luke's University Health Network,Bethlehem,42077
+NCT02291237,University of Pittsburgh Medical Center,Pittsburgh,42003
+NCT02291237,St. Thomas Research Institute,Nashville,47037
+NCT02291237,Vanderbilt University Medical Center,Nashville,47037
+NCT02291237,Houston Methodist Hospital,Houston,48201
+NCT02291237,Texas Heart Institute,Houston,48201
+NCT02291237,UT Southwestern Medical Center,Houston,48201
+NCT02291237,University of Washington,Seattle,53033
+NCT02291237,Marshfield Clinic Research Institute,Marshfield,55141
+NCT02291237,Medical College of Wisconsin,Milwaukee,55079
+NCT02842242,Mayo Clinic Arizona,Scottsdale,04013
+NCT02842242,Yale New Haven Hospital,New Haven,09170
+NCT02842242,Tufts Medical Center,Boston,25025
+NCT02842242,Washington University St. Louis,St Louis,29510
+NCT02842242,Duke Health Center at Southpoint,Durham,37063
+NCT02842242,Oregon Health and Science University,Portland,41051
+NCT02842242,Hospital of the University of Pennsylvania (Penn Heart and Vascular Center),Philadelphia,42101
+NCT03442764,Mayo Clinic Arizona,Scottsdale,04013
+NCT03442764,Cedars-Sinai Medical Center (Smidt Heart Institute),Los Angeles,06037
+NCT03442764,Stanford Hospital and Clinics/Stanford University,Palo Alto,06085
+NCT03442764,"University of California, San Francisco",San Francisco,06075
+NCT03442764,Yale New Haven Hospital,New Haven,09170
+NCT03442764,Northwestern University,Evanston,17031
+NCT03442764,St. Vincent Medical Group,Indianapolis,18097
+NCT03442764,University of Iowa Hospitals and clinics,Iowa City,19103
+NCT03442764,University of Maryland Medical System,Baltimore,24510
+NCT03442764,Brigham and Women's Hospital,Boston,25025
+NCT03442764,Michigan Medicine,Ann Arbor,26161
+NCT03442764,Henry Ford Hospital,Detroit,26163
+NCT03442764,Washington University School of Medicine,St Louis,29510
+NCT03442764,NYU Winthrop Hospital,Mineola,36059
+NCT03442764,NYU Langone Medical Center,New York,36061
+NCT03442764,Carolinas Medical Center,Charlotte,37119
+NCT03442764,Duke Cardiology at Southpoint,Durham,37063
+NCT03442764,University of Cincinnati Medical Center,Cincinnati,39061
+NCT03442764,Oregon Health and Science University,Portland,41051
+NCT03442764,St. Luke's Cardiology Associates,Bethlehem,42077
+NCT03442764,Penn State Health Milton S. Hershey Medical Center,Hershey,42043
+NCT03442764,University of Pennsylvania,Philadelphia,42101
+NCT03442764,UPMC Presbyterian,Pittsburgh,42003
+NCT03442764,The University of Texas Southwestern Medical Center at Dallas,Dallas,48113
+NCT03442764,"Baylor St. Luke Medical Center at Houston, Texas Heart Institute Out-patient Clinic",Houston,48201
+NCT03442764,Houston Methodist Hospital,Houston,48201
+NCT03442764,Intermountain Medical Center,Murray,49035
+NCT03442764,University of Utah Medical Center,Salt Lake City,49035
+NCT03442764,University of Virginia,Charlottesville,51540
+NCT03442764,Virginia Commonwealth University,Richmond,51760
+NCT03442764,University of Washington Medical Center,Seattle,53033
+NCT03442764,Unity Point Health Meriter Heart and Vascular Institute,Madison,55025
+NCT03496168,Local Institution - 0003,Scottsdale,04013
+NCT03496168,Local Institution - 0001,New Haven,09170
+NCT03496168,Local Institution - 0004,Durham,37063
+NCT03496168,Local Institution - 0002,Portland,41051
+NCT03470545,Mayo Clinic Arizona,Scottsdale,04013
+NCT03470545,Cedars-Sinai Medical Center (Smidt Heart Institute),Los Angeles,06037
+NCT03470545,UCSF School of Medicine,San Francisco,06075
+NCT03470545,Stanford University,Stanford,06085
+NCT03470545,Yale New Haven Hospital,New Haven,09170
+NCT03470545,Mayo Clinic Jacksonville - PPDS,Jacksonville,12031
+NCT03470545,Northwestern University,Chicago,17031
+NCT03470545,University Of Iowa Hospitals And Clinics,Iowa City,19103
+NCT03470545,Brigham and Women's Hospital,Boston,25025
+NCT03470545,University of Michigan,Ann Arbor,26161
+NCT03470545,Spectrum Health,Grand Rapids,26081
+NCT03470545,Washington University School of Medicine,St Louis,29510
+NCT03470545,NYU Langone Medical Center,New York,36061
+NCT03470545,Columbia University Medical Center,New York,36061
+NCT03470545,Carolinas Medical Center,Charlotte,37119
+NCT03470545,Duke Cardiology at Southpoint,Durham,37063
+NCT03470545,Cincinnati Children's Hospital Medical Center,Cincinnati,39061
+NCT03470545,Oregon Health & Science University,Portland,41051
+NCT03470545,St. Luke's Cardiology Associates,Bethlehem,42077
+NCT03470545,University of Pennsylvania (Penn Heart and Vascular Center),Philadelphia,42101
+NCT03470545,University of Pittsburgh Medical Center Presbyterian,Pittsburgh,42003
+NCT03470545,Methodist University Hospital,Memphis,47157
+NCT03470545,University of Texas Southwestern Medical Center,Dallas,48113
+NCT03470545,Houston Methodist Hospital,Houston,48201
+NCT03470545,University of Texas Houston Medical School,Houston,48201
+NCT03470545,Intermountain Medical Center,Salt Lake City,49035
+NCT03470545,University of Utah,Salt Lake City,49035
+NCT03470545,University of Virginia Health System,Charlottesville,51540
+NCT03470545,University of Washington Medical Center,Seattle,53033
+NCT04219826,Cedar-Sinai Medical Center,Los Angeles,06037
+NCT04219826,UCSF Medical Center,San Francisco,06075
+NCT04219826,Northwestern University,Evanston,17031
+NCT04219826,Tufts Medical Center,Boston,25025
+NCT04219826,Massachusetts General Hospital,Boston,25025
+NCT04219826,Brigham and Women's Hospital,Boston,25025
+NCT04219826,Michigan Medicine - University of Michigan,Ann Arbor,26161
+NCT04219826,Washington University School of Medicine,St Louis,29510
+NCT04219826,New York University Langone Health Medical Center,New York,36061
+NCT04219826,Carolinas Medical Center,Charlotte,37119
+NCT04219826,Duke Cardiology at Southpoint,Durham,37063
+NCT04219826,Oregon Health and Science University,Portland,41051
+NCT04219826,Hospital of the University of Pennsylvania (University of Pennsylvania School of Medicine),Philadelphia,42101
+NCT04219826,UMPC Heart and Vascular Institute,Pittsburgh,42003
+NCT04219826,UT Southwestern Medical Center,Dallas,48113
+NCT04219826,Houston Methodist Hospital,Houston,48201
+NCT04219826,Intermountain Medical Center,Murray,49035
+NCT04219826,University of Virginia Health System,Charlottesville,51540
+NCT04349072,Local Institution - 0009,Los Angeles,06037
+NCT04349072,Local Institution - 0011,Stanford,06085
+NCT04349072,Local Institution - 0001,New Haven,09170
+NCT04349072,Local Institution - 0021,Weston,12011
+NCT04349072,Local Institution - 0016,Boston,25025
+NCT04349072,Local Institution - 0007,Boston,25025
+NCT04349072,Local Institution - 0006,Ann Arbor,26161
+NCT04349072,Local Institution - 0013,Grand Rapids,26081
+NCT04349072,Local Institution - 0015,Rochester,27109
+NCT04349072,Local Institution - 0005,St Louis,29510
+NCT04349072,Local Institution - 0010,New York,36061
+NCT04349072,Local Institution - 0017,Valhalla,36119
+NCT04349072,Local Institution - 0004,Durham,37063
+NCT04349072,Local Institution - 0020,Cleveland,39035
+NCT04349072,Local Institution - 0002,Portland,41051
+NCT04349072,Local Institution - 0003,Philadelphia,42101
+NCT04349072,Local Institution - 0019,Pittsburgh,42003
+NCT04349072,Local Institution - 0014,Nashville,47037
+NCT04349072,Local Institution - 0018,Nashville,47037
+NCT04349072,Local Institution,Houston,48201
+NCT04349072,Local Institution - 0012,Murray,49035
+NCT05186818,Alaska Heart and Vascular Institute,Anchorage,02020
+NCT05186818,UC San Diego Health - Sulpizio Cardiovascular Center,La Jolla,06073
+NCT05186818,Cedars-Sinai Medical Center - Smidt Heart Institute Clinic,Los Angeles,06037
+NCT05186818,University of California San Francisco,San Francisco,06075
+NCT05186818,Stanford University Hospital,Stanford,06085
+NCT05186818,Yale School of Medicine,New Haven,09170
+NCT05186818,Yale University School of Medicine,New Haven,09170
+NCT05186818,MedStar Washington Hospital Center,Washington D.C.,11001
+NCT05186818,Holy Cross Hospital / Cardiology Associates,Fort Lauderdale,12011
+NCT05186818,Mayo Clinic Florida,Jacksonville,12031
+NCT05186818,Emory Clinic,Atlanta,13089
+NCT05186818,Piedmont Fayette Hospital,Fayetteville,13113
+NCT05186818,Northwestern University,Chicago,17031
+NCT05186818,University of Iowa,Iowa City,19103
+NCT05186818,MedStar Medical Group Cardiology at Union Memorial,Baltimore,24510
+NCT05186818,Medstar Franklin Square Medical Center,Baltimore,24005
+NCT05186818,Massachusetts General Hospital,Boston,25025
+NCT05186818,Brigham and Women's Hospital,Boston,25025
+NCT05186818,Lahey Hospital & Medical Center,Burlington,25017
+NCT05186818,Michigan Medicine,Ann Arbor,26161
+NCT05186818,Henry Ford Medical Center,Detroit,26163
+NCT05186818,Spectrum Health Medical Group Cardiovascular Medicine,Grand Rapids,26081
+NCT05186818,M Health Fairview University of Minnesota Medical Center - East Bank,Minneapolis,27053
+NCT05186818,Mayo Clinic,Rochester,27109
+NCT05186818,Saint Luke's Hospital of Kansas City,Kansas City,29095
+NCT05186818,Washington University School of Medicine,St Louis,29510
+NCT05186818,Morristown Medical Center,Morristown,34027
+NCT05186818,NYU Langone Health,New York,36061
+NCT05186818,Mount Sinai Hospital,New York,36061
+NCT05186818,Columbia University Medical Center/NY Presbyterian Hospital,New York,36061
+NCT05186818,Westchester Medical Center,Valhalla,36119
+NCT05186818,Sanger Heart and Vascular Institute,Charlotte,37119
+NCT05186818,Sanger Heart and Vascular Institute - HCM Clinic,Charlotte,37119
+NCT05186818,Duke Health Center Arringdon,Morrisville,37183
+NCT05186818,Cleveland Clinic,Cleveland,39035
+NCT05186818,The Ohio State University Wexner Medical Center,Columbus,39049
+NCT05186818,Ascension St. John Clinical Research Institute,Tulsa,40143
+NCT05186818,Oregon Health & Science University,Portland,41051
+NCT05186818,Hospital of the University of Pennsylvania (University of Pennsylvania School of Medicine),Philadelphia,42101
+NCT05186818,UPMC Presbyterian,Pittsburgh,42003
+NCT05186818,"Stern Cardiovascular Foundation, Inc",Germantown,47157
+NCT05186818,Vanderbilt University Medical Center,Nashville,47037
+NCT05186818,The University of Texas Southwestern Medical Center,Dallas,48113
+NCT05186818,Houston Methodist Hospital,Houston,48201
+NCT05186818,University of Utah Hospital,Salt Lake City,49035
+NCT05186818,University of Virginia Health System University Hospital,Charlottesville,51540
+NCT05186818,University of Washington Medical,Seattle,53033
+NCT05186818,Froedtert Hospital,Milwaukee,55079
+NCT05582395,Local Institution - 0082,Birmingham,01073
+NCT05582395,Local Institution - 0458,Phoenix,04013
+NCT05582395,Local Institution - 0409,La Jolla,06073
+NCT05582395,Local Institution - 0010,Los Angeles,06037
+NCT05582395,Local Institution - 0406,San Francisco,06075
+NCT05582395,Local Institution - 0079,Stanford,06085
+NCT05582395,Local Institution - 0468,Gainesville,12001
+NCT05582395,Local Institution - 0281,Tampa,12057
+NCT05582395,Local Institution - 0092,Atlanta,13089
+NCT05582395,Local Institution - 0424,Indianapolis,18097
+NCT05582395,Local Institution - 0070,Iowa City,19103
+NCT05582395,Local Institution - 0410,Kansas City,20209
+NCT05582395,Local Institution - 0484,Louisville,21111
+NCT05582395,Local Institution - 0127,Baltimore,24510
+NCT05582395,Local Institution - 0479,Boston,25025
+NCT05582395,Local Institution - 0500,Boston,25025
+NCT05582395,Local Institution - 0464,Ann Arbor,26161
+NCT05582395,Local Institution - 0064,Detroit,26163
+NCT05582395,Local Institution - 0455,Grand Rapids,26081
+NCT05582395,Local Institution - 0431,Rochester,27109
+NCT05582395,Local Institution - 0461,St Louis,29510
+NCT05582395,Local Institution - 0435,Omaha,31055
+NCT05582395,Local Institution - 0490,Morristown,34027
+NCT05582395,Local Institution - 0449,Manhasset,36059
+NCT05582395,Local Institution - 0486,New York,36061
+NCT05582395,Local Institution - 0007,Stony Brook,36103
+NCT05582395,Local Institution - 0426,Valhalla,36119
+NCT05582395,Local Institution - 0094,Charlotte,37119
+NCT05582395,Local Institution - 0065,Durham,37063
+NCT05582395,Local Institution - 0083,Cleveland,39035
+NCT05582395,Local Institution - 0047,Hershey,42043
+NCT05582395,Local Institution - 0444,Lancaster,42071
+NCT05582395,Local Institution - 0263,Philadelphia,42101
+NCT05582395,Local Institution - 0081,Pittsburgh,42003
+NCT05582395,Local Institution - 0207,Germantown,47157
+NCT05582395,Local Institution - 0089,Dallas,48113
+NCT05582395,Local Institution - 0365,Dallas,48113
+NCT05582395,Local Institution - 0492,Plano,48085
+NCT05582395,Local Institution - 0402,Salt Lake City,49035
+NCT05582395,Local Institution - 0478,Charlottesville,51540
+NCT05582395,Local Institution - 0095,Richmond,51760
+NCT05556343,Local Institution - 0026,La Jolla,06073
+NCT05556343,Local Institution - 0014,Los Angeles,06037
+NCT05556343,Local Institution - 0016,San Francisco,06075
+NCT05556343,Local Institution - 0001,Kansas City,20209
+NCT05556343,Local Institution - 0032,New York,36061
+NCT05556343,Local Institution - 0013,Durham,37063
+NCT05556343,Local Institution - 0031,Cincinnati,39061
+NCT05556343,Local Institution - 0015,Cleveland,39035
+NCT05556343,Local Institution - 0024,Portland,41051
+NCT05556343,Local Institution - 0021,Nashville,47037
+NCT05556343,Local Institution - 0025,San Antonio,48029
+NCT05556343,Local Institution - 0006,Salt Lake City,49035
+NCT05767346,Alaska Heart and Vascular Institute,Anchorage,02020
+NCT05767346,Mayo Clinic,Phoenix,04013
+NCT05767346,UC San Diego Health - Sulpizio Cardiovascular Center,La Jolla,06073
+NCT05767346,Cedars-Sinai Medical Center (Smidt Heart Institute),Los Angeles,06037
+NCT05767346,Yale New Haven Hospital,New Haven,09170
+NCT05767346,AdventHealth,Orlando,12095
+NCT05767346,Emory Clinic,Atlanta,13089
+NCT05767346,Piedmont Fayette Hospital,Fayetteville,13113
+NCT05767346,Northwestern University,Evanston,17031
+NCT05767346,Massachusetts General Hospital,Boston,25025
+NCT05767346,Brigham and Women's Hospital,Boston,25025
+NCT05767346,Lahey Hospital & Medical Center,Burlington,25017
+NCT05767346,Henry Ford Hospital,Detroit,26163
+NCT05767346,Saint Luke's Hospital of Kansas City,Kansas City,29095
+NCT05767346,Morristown Medical Center,Morristown,34027
+NCT05767346,Columbia University Medical Center/New York Presbyterian Hospital,New York,36061
+NCT05767346,Sanger Heart & Vascular Institute - HCM Clinic,Charlotte,37119
+NCT05767346,Duke Health Center Arringdon,Morrisville,37183
+NCT05767346,Providence St. Vincent Medical Center,Portland,41067
+NCT05767346,Oregon Health & Science University,Portland,41051
+NCT05767346,Division of Heart Failure and Transplantation (Hospital of the University of Pennsylvania),Philadelphia,42101
+NCT05767346,Medical University of South Carolina,Charleston,45019
+NCT05767346,Ascension Saint Thomas Heart West,Nashville,47037
+NCT05767346,Vanderbilt University Medical Center,Nashville,47037
+NCT05767346,CHI St. Luke's Health Baylor-St. Luke's Medical Center,Houston,48201
+NCT05767346,Houston Methodist Hospital,Houston,48201
+NCT05767346,Intermountain Medical Center,Murray,49035
+NCT05767346,Inova Schar Heart and Vascular,Falls Church,51059
+NCT04826185,Imbria Investigational Site,La Jolla,06073
+NCT04826185,Imbria Investigational Site,Los Angeles,06037
+NCT04826185,Imbria Investigational Site,San Francisco,06075
+NCT04826185,Imbria Investigational Site,Chicago,17031
+NCT04826185,Imbria Investigational Site,Boston,25025
+NCT04826185,Imbria Investigational Site,Burlington,25017
+NCT04826185,Imbria Investigational Site,St Louis,29510
+NCT04826185,Imbria Investigational Site,Morristown,34027
+NCT04826185,Imbria Investigational Site,New York,36061
+NCT04826185,Imbria Investigational Site,Charlotte,37119
+NCT04826185,Imbria Investigational Site,Portland,41051
+NCT04826185,Imbria Investigational Site,Houston,48201
+NCT04826185,Imbria Investigational Site,Salt Lake City,49035
+NCT06081894,University of Alabama at Birmingham,Birmingham,01073
+NCT06081894,UC San Diego Health - Sulpizio Cardiovascular Center,La Jolla,06073
+NCT06081894,Keck Medical Center of USC (Outpatient Clinic),Los Angeles,06037
+NCT06081894,Cedars-Sinai Medical Center (Smidt Heart Institute),Los Angeles,06037
+NCT06081894,UCLA Medical Center Cardiovascular Clinic,Los Angeles,06037
+NCT06081894,University of California San Francisco,San Francisco,06075
+NCT06081894,Lundquist Institute for Biomedical Innovation at Harbor-UCLA Medical Center,Torrance,06037
+NCT06081894,Yale New Haven Hospital,New Haven,09170
+NCT06081894,MedStar Washington Hospital Center,Washington D.C.,11001
+NCT06081894,Holy Cross Medical Group - Cardiology Associates,Fort Lauderdale,12011
+NCT06081894,"Investigational Drug Services, AdventHealth Orlando",Orlando,12095
+NCT06081894,Emory Clinic,Atlanta,13089
+NCT06081894,Piedmont Heart Institute (CPET),Fayetteville,13113
+NCT06081894,The Queen's Medical Center-Punchbowl,Honolulu,15003
+NCT06081894,Northwestern University,Evanston,17031
+NCT06081894,Ascension St. Vincent,Indianapolis,18097
+NCT06081894,University of Iowa Hospitals and Clinics,Iowa City,19103
+NCT06081894,The University of Kansas Medical Center,Kansas City,20209
+NCT06081894,MedStar Union Memorial Hospital,Baltimore,24510
+NCT06081894,Massachusetts General Hospital,Boston,25025
+NCT06081894,Brigham and Women's Hospital,Boston,25025
+NCT06081894,Lahey Hospital & Medical Center,Burlington,25017
+NCT06081894,Michigan Medicine,Ann Arbor,26161
+NCT06081894,Henry Ford Hospital,Detroit,26163
+NCT06081894,M Health Fairview University of Minnesota Medical Center - East Bank,Minneapolis,27053
+NCT06081894,Mayo Clinic,Rochester,27109
+NCT06081894,Saint Luke's Hospital of Kansas City,Kansas City,29095
+NCT06081894,Morristown Medical Center,Morristown,34027
+NCT06081894,Northwell Health North Shore University Hospital,Manhasset,36059
+NCT06081894,NYU Langone Health,New York,36061
+NCT06081894,Weill Cornell Medicine,New York,36061
+NCT06081894,Mount Sinai Hospital,New York,36061
+NCT06081894,Columbia University Medical Center/New York Presbyterian Hospital,New York,36061
+NCT06081894,Westchester Medical Center,Valhalla,36119
+NCT06081894,Sanger Heart & Vascular Institute - HCM Clinic,Charlotte,37119
+NCT06081894,The Lindner Research Center at The Christ Hospital,Cincinnati,39061
+NCT06081894,University Hospitals Cleveland Medical Center,Cleveland,39035
+NCT06081894,Cleveland Clinic,Cleveland,39035
+NCT06081894,Providence St. Vincent Medical Center,Portland,41067
+NCT06081894,Oregon Health & Science University,Portland,41051
+NCT06081894,Hospital of the University of Pennsylvania,Philadelphia,42101
+NCT06081894,UPMC Presbyterian,Pittsburgh,42003
+NCT06081894,Medical University of South Carolina,Charleston,45019
+NCT06081894,Greenville Memorial Hospital,Greenville,45045
+NCT06081894,Ascension Saint Thomas Heart West,Nashville,47037
+NCT06081894,Vanderbilt University Medical Center,Nashville,47037
+NCT06081894,Baylor College of Medicine,Houston,48201
+NCT06081894,Houston Methodist Hospital,Houston,48201
+NCT06081894,Intermountain Medical Center,Murray,49035
+NCT06081894,University of Utah Health,Salt Lake City,49035
+NCT06081894,University of Virginia,Charlottesville,51540
+NCT06081894,Inova Health Care Services,Falls Church,51059
+NCT06081894,VCU Health Downtown Medical Campus,Richmond,51760
+NCT06081894,Carilion Clinic Cardiology,Roanoke,51770
+NCT06081894,Virginia Mason Medical Center,Seattle,53033
+NCT06081894,Providence Sacred Heart Medical Center & Children's Hospital (CPET),Spokane,53063
+NCT06081894,WVU Medicine,Morgantown,54061
+NCT06081894,University of Wisconsin Hospitals and Clinics,Madison,55025
+NCT06081894,Aurora St. Luke's Medical Center,Milwaukee,55079
+NCT06081894,Medical College of Wisconsin/Froedtert Hospital,Milwaukee,55079
+NCT06253221,Local Institution - 0017,Birmingham,01073
+NCT06253221,Local Institution - 0050,Phoenix,04013
+NCT06253221,Local Institution - 0032,Los Angeles,06037
+NCT06253221,Local Institution - 0008,Los Angeles,06037
+NCT06253221,Local Institution - 0033,Palo Alto,06085
+NCT06253221,Local Institution - 0044,San Diego,06073
+NCT06253221,Local Institution - 0038,Aurora,08001
+NCT06253221,Local Institution - 0031,St. Petersburg,12103
+NCT06253221,Local Institution - 0053,Atlanta,13089
+NCT06253221,Local Institution - 0013,Chicago,17031
+NCT06253221,Local Institution - 0009,Indianapolis,18097
+NCT06253221,Local Institution - 0043,Boston,25025
+NCT06253221,Local Institution - 0002,Ann Arbor,26161
+NCT06253221,Local Institution - 0037,St Louis,29510
+NCT06253221,Local Institution - 0052,Morristown,34027
+NCT06253221,Local Institution - 0010,New Hyde Park,36059
+NCT06253221,Local Institution - 0024,New York,36061
+NCT06253221,Local Institution - 0036,New York,36061
+NCT06253221,Local Institution - 0040,The Bronx,36005
+NCT06253221,Local Institution - 0015,Charlotte,37119
+NCT06253221,Local Institution - 0039,Durham,37063
+NCT06253221,Local Institution - 0019,Cincinnati,39061
+NCT06253221,Local Institution - 0001,Cleveland,39035
+NCT06253221,Local Institution - 0029,Columbus,39049
+NCT06253221,Local Institution - 0030,Philadelphia,42101
+NCT06253221,Local Institution - 0005,Pittsburgh,42003
+NCT06253221,Local Institution - 0034,Memphis,47157
+NCT06253221,Local Institution - 0045,Austin,48453
+NCT06253221,Local Institution - 0054,Houston,48201
+NCT06253221,Local Institution - 0003,Salt Lake City,49035
+NCT06253221,Local Institution - 0012,Charlottesville,51540
